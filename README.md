@@ -1,3 +1,5 @@
+> **Status (Nov 2026): early portfolio build (Dec 2025), archived.** Built before my research practice (held-out evaluation, baselines first). Not a research result. Its headline 0.0 pass-through rate is circular by construction: the verifier hard-codes phrases from its own evaluation set, so do not cite it. Current research: [Lakshmi-Chakradhar-Vijayarao](https://github.com/Lakshmi-Chakradhar-Vijayarao).
+
 ---
 
 # SafeRAG — Safety-Gated, Claim-Level Verification for RAG Systems
